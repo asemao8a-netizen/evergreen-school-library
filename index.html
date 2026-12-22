@@ -1,33 +1,191 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Evergreen | School Library</title><link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Evergreen School Library — discover, read and borrow books.">
+  <title>Evergreen School Library</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header class="nav">
-  <a class="logo" href="#"><span class="logo-icon">E</span> EVERGREEN <small> SCHOOL LIBRARY</small></a>
-  <nav><a href="#catalog">Catalog</a><a href="#how">How it works</a></nav>
-  <div id="accountArea"><button class="btn ghost" id="loginBtn">Log in</button><button class="btn primary" id="signupBtn">Create account</button></div>
-</header>
-<main>
-<section class="hero">
- <div><p class="eyebrow">READ · DISCOVER · GROW</p><h1>Your next chapter<br>starts <i>here.</i></h1><p class="lead">A welcoming digital library for the Evergreen school community. Discover books, read their descriptions and request a reservation.</p><a class="btn primary" href="#catalog">Explore books <b>↗</b></a></div>
- <div class="hero-visual"><div class="circle"></div><div class="bookshape b1">THE<br>WORLD<br>OF IDEAS</div><div class="bookshape b2">A NEW<br>CHAPTER</div><div class="bookshape b3">READ<br>MORE</div><span class="spark">✳</span></div>
-</section>
-<section class="metrics"><div><b id="totalBooks">8</b><span>Books in catalog</span></div><div><b>Anytime</b><span>Browse the collection</span></div><div><b>One place</b><span>For every reader</span></div></section>
-<section class="section" id="catalog">
- <div class="section-head"><div><p class="eyebrow">FIND SOMETHING GREAT</p><h2>Explore the catalog</h2></div><p>Read a book summary before you reserve it.</p></div>
- <div class="filters"><input id="searchInput" placeholder="Search title, author or keyword..." type="search"><select id="categoryFilter"><option>All categories</option><option>Fiction</option><option>Science</option><option>History</option><option>Personal Growth</option></select><select id="availabilityFilter"><option value="all">Any availability</option><option value="yes">Available now</option></select></div>
- <div class="book-grid" id="bookGrid"></div>
-</section>
-<section class="how" id="how"><div><p class="eyebrow">SIMPLE AND CLEAR</p><h2>How the library works</h2></div><div class="steps"><article><b>01</b><h3>Discover</h3><p>Search the catalog and explore book descriptions, authors and categories.</p></article><article><b>02</b><h3>Reserve</h3><p>Sign in and send a reservation request for an available title.</p></article><article><b>03</b><h3>Collect & read</h3><p>The librarian reviews your request and records when a book is issued and returned.</p></article></div></section>
-<section class="panel hidden" id="dashboard"><div class="section-head"><div><p class="eyebrow">YOUR LIBRARY SPACE</p><h2 id="dashboardTitle">My account</h2></div><button class="btn ghost" id="logoutBtn">Log out</button></div><div id="dashboardContent"></div></section>
-</main>
-<footer><span>© 2026 Evergreen School Library</span><span>Created for learning and discovery ✳</span></footer>
 
-<div class="overlay hidden" id="authModal"><div class="dialog"><button class="x" data-close="authModal">×</button><p class="eyebrow">EVERGREEN COMMUNITY</p><h2 id="authHeading">Log in</h2><form id="authForm"><label id="nameWrap">Full name<input id="fullName" autocomplete="name" placeholder="Your full name"></label><label>Email address<input id="email" type="email" required autocomplete="email" placeholder="name@example.com"></label><label>Password<input id="password" type="password" required minlength="6" autocomplete="current-password" placeholder="At least 6 characters"></label><p class="error" id="authError"></p><button class="btn primary wide" id="authSubmit">Log in</button></form><p class="switch" id="authSwitch"></p><p class="demo-note">School demo: accounts are stored only in this browser. Do not use a real password.</p></div></div>
-<div class="overlay hidden" id="bookModal"><div class="dialog detail"><button class="x" data-close="bookModal">×</button><div id="bookDetail"></div></div></div>
-<div class="toast" id="toast"></div>
-<script src="app.js"></script>
-</body></html>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Evergreen Library home">
+      <span class="brand-icon">✦</span>
+      <span>
+        <strong>EVERGREEN</strong>
+        <small>SCHOOL LIBRARY</small>
+      </span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="#catalog">Explore books</a>
+      <a href="#about">About</a>
+      <button id="accountButton" class="nav-button">Sign in</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">WELCOME TO YOUR LIBRARY</span>
+        <h1>Every book opens<br> a new <em>world.</em></h1>
+        <p>
+          Discover stories, explore new ideas and find your next favourite
+          book at Evergreen School Library.
+        </p>
+        <a class="primary-button" href="#catalog">Explore the collection <span>→</span></a>
+        <div class="hero-note">READ · DISCOVER · GROW</div>
+      </div>
+
+      <div class="hero-art" aria-label="Decorative illustration of books">
+        <div class="sun-shape"></div>
+        <div class="hero-book book-one"><span>THE<br>LITTLE<br>PRINCE</span></div>
+        <div class="hero-book book-two"><span>WONDER</span></div>
+        <div class="hero-book book-three"><span>THE<br>HOBBIT</span></div>
+        <div class="hero-plant">✦</div>
+      </div>
+    </section>
+
+    <section class="quick-info">
+      <div><strong>20</strong><span>Selected books</span></div>
+      <div><strong>3</strong><span>Languages</span></div>
+      <div><strong>1</strong><span>Community of readers</span></div>
+    </section>
+
+    <section id="catalog" class="catalog-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">FIND YOUR NEXT READ</span>
+          <h2>Explore our collection</h2>
+          <p>Browse books in English, Russian and Kyrgyz.</p>
+        </div>
+        <span class="collection-count" id="bookCount">20 BOOKS</span>
+      </div>
+
+      <div class="catalog-tools">
+        <label class="search-box">
+          <span>⌕</span>
+          <input id="searchInput" type="search" placeholder="Search by title or author..." aria-label="Search books">
+        </label>
+
+        <select id="languageFilter" aria-label="Filter by language">
+          <option value="all">All languages</option>
+          <option value="English">English</option>
+          <option value="Russian">Russian</option>
+          <option value="Kyrgyz">Kyrgyz</option>
+        </select>
+
+        <select id="categoryFilter" aria-label="Filter by category">
+          <option value="all">All categories</option>
+          <option value="Fiction">Fiction</option>
+          <option value="Fantasy">Fantasy</option>
+          <option value="Science">Science</option>
+          <option value="Personal Growth">Personal Growth</option>
+          <option value="Classic">Classic</option>
+          <option value="Adventure">Adventure</option>
+        </select>
+
+        <select id="availabilityFilter" aria-label="Filter by availability">
+          <option value="all">Any availability</option>
+          <option value="available">Available</option>
+          <option value="unavailable">Unavailable</option>
+        </select>
+      </div>
+
+      <div id="bookGrid" class="book-grid">
+        <!-- Book cards are created by app.js -->
+      </div>
+
+      <div id="emptyState" class="empty-state hidden">
+        <span>⌕</span>
+        <h3>No books found</h3>
+        <p>Try changing your search or filters.</p>
+      </div>
+    </section>
+
+    <section id="about" class="about-section">
+      <div class="about-mark">✦</div>
+      <div>
+        <span class="eyebrow">MORE THAN JUST BOOKS</span>
+        <h2>A place for curious minds.</h2>
+        <p>
+          Evergreen School Library brings together readers, ideas and
+          cultures. Whether you enjoy fiction, science or discovering
+          something new, there is a book waiting for you.
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#">
+      <span class="brand-icon">✦</span>
+      <span><strong>EVERGREEN</strong><small>SCHOOL LIBRARY</small></span>
+    </a>
+    <p>Read. Discover. Grow.</p>
+    <small>© 2026 Evergreen School Library</small>
+  </footer>
+
+  <!-- Book details and summary window -->
+  <div id="bookModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-backdrop" data-close="bookModal"></div>
+    <div class="modal-panel">
+      <button class="modal-close" data-close="bookModal" aria-label="Close">×</button>
+      <div id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- Sign in / registration window -->
+  <div id="authModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="authTitle">
+    <div class="modal-backdrop" data-close="authModal"></div>
+    <div class="modal-panel auth-panel">
+      <button class="modal-close" data-close="authModal" aria-label="Close">×</button>
+      <span class="eyebrow">WELCOME TO EVERGREEN</span>
+      <h2 id="authTitle">Create your account</h2>
+      <p class="modal-intro">Join the library community.</p>
+
+      <form id="authForm">
+        <label for="authName">Full name</label>
+        <input id="authName" name="name" type="text" placeholder="Your name" required>
+
+        <label for="authEmail">Email address</label>
+        <input id="authEmail" name="email" type="email" placeholder="you@example.com" required>
+
+        <label for="authPassword">Password</label>
+        <input id="authPassword" name="password" type="password" placeholder="At least 6 characters" minlength="6" required>
+
+        <label for="authRole">Account type</label>
+        <select id="authRole" name="role" required>
+          <option value="User">User</option>
+          <option value="Librarian">Librarian</option>
+        </select>
+
+        <p class="security-note">
+          Demo note: librarian access is not protected in this prototype.
+          A real school library needs administrator approval for librarian accounts.
+        </p>
+
+        <button class="primary-button full-button" type="submit">Create account</button>
+      </form>
+
+      <p class="switch-auth">
+        Already have an account?
+        <button id="switchAuthMode" type="button">Sign in</button>
+      </p>
+      <p id="authMessage" class="form-message" aria-live="polite"></p>
+    </div>
+  </div>
+
+  <!-- User and librarian dashboard -->
+  <div id="dashboardModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="dashboardTitle">
+    <div class="modal-backdrop" data-close="dashboardModal"></div>
+    <div class="modal-panel dashboard-panel">
+      <button class="modal-close" data-close="dashboardModal" aria-label="Close">×</button>
+      <div id="dashboardContent"></div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
