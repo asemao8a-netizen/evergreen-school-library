@@ -1,6 +1,6 @@
 
 const BOOKS = [
-  // ENGLISH BOOKS
+  // ENGLISH
   {
     id: 1,
     title: "The Little Prince",
@@ -8,7 +8,7 @@ const BOOKS = [
     language: "English",
     category: "Fiction",
     color: "#dcecff",
-    summary: "A young prince travels from planet to planet and meets different characters. Through his journey, he learns about friendship, responsibility, love, and what truly matters in life. The story reminds readers that important things cannot always be seen with the eyes."
+    summary: "A young prince travels from planet to planet and meets different characters. Through his journey, he learns about friendship, responsibility, love, and what truly matters in life."
   },
   {
     id: 2,
@@ -26,7 +26,7 @@ const BOOKS = [
     language: "English",
     category: "Fantasy",
     color: "#e8f5e9",
-    summary: "Bilbo Baggins is a quiet hobbit who unexpectedly joins a dangerous adventure with a group of dwarves. Their journey is full of challenges, unexpected friendships, and discoveries. Bilbo gradually becomes more confident and brave."
+    summary: "Bilbo Baggins is a quiet hobbit who unexpectedly joins a dangerous adventure with a group of dwarves. Their journey is full of challenges, unexpected friendships, and discoveries."
   },
   {
     id: 4,
@@ -35,7 +35,7 @@ const BOOKS = [
     language: "English",
     category: "Science",
     color: "#e3f2fd",
-    summary: "Stephen Hawking introduces readers to some of the biggest questions in physics. The book explores the universe, black holes, time, space, and the origins of everything. It makes complex scientific ideas more accessible."
+    summary: "Stephen Hawking introduces readers to some of the biggest questions in physics. The book explores the universe, black holes, time, space, and the origins of everything."
   },
   {
     id: 5,
@@ -53,7 +53,7 @@ const BOOKS = [
     language: "English",
     category: "Biography",
     color: "#fff3e0",
-    summary: "The book tells the stories of African-American women mathematicians who worked at NASA. Their calculations helped make important space missions possible. It highlights their intelligence, determination, and contribution to science."
+    summary: "The book tells the stories of African-American women mathematicians who worked at NASA. Their calculations helped make important space missions possible."
   },
   {
     id: 7,
@@ -62,10 +62,10 @@ const BOOKS = [
     language: "English",
     category: "Self-development",
     color: "#e0f2f1",
-    summary: "James Clear explains how small daily habits can lead to meaningful long-term changes. The book discusses how habits are formed and how people can build useful routines, improve their environment, and stay consistent."
+    summary: "James Clear explains how small daily habits can lead to meaningful long-term changes. The book discusses how habits are formed and how people can build useful routines."
   },
 
-  // RUSSIAN BOOKS
+  // RUSSIAN
   {
     id: 8,
     title: "Маленький принц",
@@ -73,7 +73,7 @@ const BOOKS = [
     language: "Russian",
     category: "Fiction",
     color: "#dcecff",
-    summary: "Маленький принц путешествует по разным планетам и встречает необычных персонажей. Во время путешествия он размышляет о дружбе, любви, ответственности и одиночестве. Книга напоминает о важности искренних чувств и человеческих отношений."
+    summary: "Маленький принц путешествует по разным планетам и встречает необычных персонажей. Во время путешествия он размышляет о дружбе, любви, ответственности и одиночестве."
   },
   {
     id: 9,
@@ -82,7 +82,7 @@ const BOOKS = [
     language: "Russian",
     category: "Classic",
     color: "#fce4ec",
-    summary: "Пётр Гринёв отправляется на службу в Белогорскую крепость и оказывается участником исторических событий во время восстания Пугачёва. Произведение рассказывает о чести, верности, любви и нравственном выборе."
+    summary: "Пётр Гринёв отправляется на службу в Белогорскую крепость и оказывается участником исторических событий во время восстания Пугачёва. Произведение рассказывает о чести, верности и любви."
   },
   {
     id: 10,
@@ -91,7 +91,7 @@ const BOOKS = [
     language: "Russian",
     category: "Classic",
     color: "#e8f5e9",
-    summary: "Повесть рассказывает о детских годах Николеньки Иртеньева. Через воспоминания героя читатель знакомится с его семьёй, переживаниями, первыми открытиями и постепенным взрослением."
+    summary: "Повесть рассказывает о детских годах Николеньки Иртеньева. Через воспоминания героя читатель знакомится с его семьёй, переживаниями, первыми открытиями и взрослением."
   },
   {
     id: 11,
@@ -100,7 +100,7 @@ const BOOKS = [
     language: "Russian",
     category: "Fiction",
     color: "#f3e5f5",
-    summary: "Август Пулман впервые идёт в обычную школу после многих лет домашнего обучения. Из-за особенностей внешности ему приходится сталкиваться с трудностями и предубеждениями. История показывает, насколько важны доброта, принятие и поддержка."
+    summary: "Август Пулман впервые идёт в обычную школу. Из-за особенностей внешности ему приходится сталкиваться с трудностями и предубеждениями. История показывает важность доброты и принятия."
   },
   {
     id: 12,
@@ -109,7 +109,7 @@ const BOOKS = [
     language: "Russian",
     category: "Science",
     color: "#e3f2fd",
-    summary: "Стивен Хокинг знакомит читателей с устройством Вселенной, природой времени, чёрными дырами и происхождением космоса. Книга помогает задуматься над фундаментальными вопросами науки и существования."
+    summary: "Стивен Хокинг знакомит читателей с устройством Вселенной, природой времени, чёрными дырами и происхождением космоса."
   },
   {
     id: 13,
@@ -118,7 +118,7 @@ const BOOKS = [
     language: "Russian",
     category: "Romance",
     color: "#fff3e0",
-    summary: "Ассоль с детства верит в предсказание о корабле с алыми парусами. Несмотря на насмешки окружающих, она сохраняет надежду. История рассказывает о мечте, вере в лучшее и способности человека создавать собственное счастье."
+    summary: "Ассоль с детства верит в предсказание о корабле с алыми парусами. Несмотря на насмешки окружающих, она сохраняет надежду. История рассказывает о мечте и вере в лучшее."
   },
   {
     id: 14,
@@ -127,10 +127,10 @@ const BOOKS = [
     language: "Russian",
     category: "Adventure",
     color: "#e0f2f1",
-    summary: "Том Сойер — любознательный и непоседливый мальчик, который постоянно попадает в приключения. Вместе с друзьями он исследует мир, сталкивается с неожиданными событиями и учится ответственности."
+    summary: "Том Сойер — любознательный и непоседливый мальчик, который постоянно попадает в приключения. Вместе с друзьями он исследует мир и учится ответственности."
   },
 
-  // KYRGYZ BOOKS
+  // KYRGYZ
   {
     id: 15,
     title: "Саманчынын жолу",
@@ -138,7 +138,7 @@ const BOOKS = [
     language: "Kyrgyz",
     category: "Classic",
     color: "#e8f5e9",
-    summary: "Повестте Толгонайдын өмүр жолу жана анын согуш жылдарындагы оор тагдыры баяндалат. Чыгармада эне мээрими, эмгек, сүйүү, жоготуу жана адамдын чыдамкайлыгы терең сүрөттөлөт."
+    summary: "Повестте Толгонайдын өмүр жолу жана анын согуш жылдарындагы оор тагдыры баяндалат. Чыгармада эне мээрими, эмгек, сүйүү жана адамдын чыдамкайлыгы сүрөттөлөт."
   },
   {
     id: 16,
@@ -147,7 +147,7 @@ const BOOKS = [
     language: "Kyrgyz",
     category: "Classic",
     color: "#e3f2fd",
-    summary: "Чыгарманын башкы каарманы — чоң атасы менен жашаган кичинекей бала. Ал жаратылышка, жомокторго жана Ак кемеге ишенет. Повесть баланын таза дүйнөсү менен чоңдордун катаал чындыгынын карама-каршылыгын көрсөтөт."
+    summary: "Чыгарманын башкы каарманы — чоң атасы менен жашаган кичинекей бала. Ал жаратылышка, жомокторго жана Ак кемеге ишенет. Повесть баланын таза дүйнөсү менен чоңдордун чындыгын көрсөтөт."
   },
   {
     id: 17,
@@ -156,7 +156,7 @@ const BOOKS = [
     language: "Kyrgyz",
     category: "Epic",
     color: "#fff3e0",
-    summary: "«Манас» — кыргыз элинин улуу баатырдык эпосу. Анда Манастын эрдиги, элин бириктирүү аракети, мекенди коргоо жана элдин биримдиги баяндалат. Эпос кыргыз элинин тарыхын, дүйнө таанымын жана маданиятын чагылдырат."
+    summary: "«Манас» — кыргыз элинин улуу баатырдык эпосу. Анда Манастын эрдиги, элин бириктирүү аракети, мекенди коргоо жана элдин биримдиги баяндалат."
   },
   {
     id: 18,
@@ -165,7 +165,7 @@ const BOOKS = [
     language: "Kyrgyz",
     category: "Romance",
     color: "#fce4ec",
-    summary: "Чыгармада согуш мезгилиндеги айыл турмушу жана Жамийла менен Даниярдын ортосундагы өзгөчө сезим баяндалат. Окуя сүйүү, эркиндик, ички дүйнө жана адамдын өз тандоосу тууралуу ой жүгүртүүгө чакырат."
+    summary: "Чыгармада согуш мезгилиндеги айыл турмушу жана Жамийла менен Даниярдын ортосундагы өзгөчө сезим баяндалат. Окуя сүйүү, эркиндик жана адамдын тандоосу тууралуу."
   },
   {
     id: 19,
@@ -174,7 +174,7 @@ const BOOKS = [
     language: "Kyrgyz",
     category: "Classic",
     color: "#f3e5f5",
-    summary: "Дүйшөн аттуу жаш мугалим алыскы айылга келип, балдарды окутууга аракет кылат. Ал көптөгөн кыйынчылыктарга карабай билимдин маанисине ишенет. Чыгарма билимге умтулуу, эмгек жана мугалимдин ролу жөнүндө."
+    summary: "Дүйшөн аттуу жаш мугалим алыскы айылга келип, балдарды окутууга аракет кылат. Чыгарма билимге умтулуу, эмгек жана мугалимдин ролу жөнүндө."
   },
   {
     id: 20,
@@ -183,7 +183,7 @@ const BOOKS = [
     language: "Kyrgyz",
     category: "Classic",
     color: "#e0f2f1",
-    summary: "Романда бир күндүн ичинде адамзаттын тарыхы, эс тутуму, салттары жана келечеги тууралуу терең ойлор берилет. Чыгармада адамдык баалуулуктарды сактоо жана өткөндү унутпоо темалары көтөрүлөт."
+    summary: "Романда адамзаттын тарыхы, эс тутуму, салттары жана келечеги тууралуу терең ойлор берилет. Чыгармада адамдык баалуулуктарды сактоо жана өткөндү унутпоо темалары көтөрүлөт."
   }
 ];
 
@@ -212,11 +212,21 @@ function save(key, value) {
   localStorage.setItem(key, JSON.stringify(value));
 }
 
+// Current user is stored separately in each browser tab.
+function loadCurrentUser() {
+  try {
+    const saved = sessionStorage.getItem(STORAGE.current);
+    return saved ? JSON.parse(saved) : null;
+  } catch {
+    return null;
+  }
+}
+
 let books = load(STORAGE.books, BOOKS);
 let requests = load(STORAGE.requests, []);
 let users = load(STORAGE.users, []);
 let accessRequests = load(STORAGE.access, []);
-let currentUser = load(STORAGE.current, null);
+let currentUser = loadCurrentUser();
 
 let activeLibrarianEmail = load(
   STORAGE.librarian,
@@ -229,7 +239,15 @@ function persistAll() {
   save(STORAGE.users, users);
   save(STORAGE.access, accessRequests);
   save(STORAGE.librarian, activeLibrarianEmail);
-  save(STORAGE.current, currentUser);
+
+  if (currentUser) {
+    sessionStorage.setItem(
+      STORAGE.current,
+      JSON.stringify(currentUser)
+    );
+  } else {
+    sessionStorage.removeItem(STORAGE.current);
+  }
 }
 
 function initialize() {
@@ -294,10 +312,12 @@ function closeModal(element) {
   element.style.display = "none";
 }
 
+// Only the currently assigned librarian has librarian permissions.
 function isLibrarian() {
-  return currentUser &&
-    currentUser.role === "Librarian" &&
-    currentUser.email === activeLibrarianEmail;
+  return Boolean(
+    currentUser &&
+    currentUser.email === activeLibrarianEmail
+  );
 }
 
 function isAvailable(bookId) {
@@ -433,12 +453,14 @@ function showBook(bookId) {
             ? `<p class="request-notice">
                 Your request status: <strong>${escapeHTML(myActiveRequest.status)}</strong>
               </p>`
-            : available
+            : available && currentUser && !isLibrarian()
               ? `<button class="primary-button"
                          data-request-book="${book.id}">
                    Request to borrow
                  </button>`
-              : `<p>This book is currently reserved or borrowed.</p>`
+              : !currentUser
+                ? `<p>Please sign in to request this book.</p>`
+                : ""
         }
       </div>
     </div>
@@ -505,7 +527,6 @@ function openAuth(mode = "login") {
       mode === "register" ? "" : "none";
   }
 
-  // Users cannot choose the Librarian role themselves.
   if (roleField) {
     roleField.value = "User";
     roleField.parentElement.style.display = "none";
@@ -576,8 +597,8 @@ function handleAuth(event) {
   }
 
   currentUser = foundUser;
-  persistAll();
 
+  persistAll();
   closeModal(getElement("authModal", "loginModal"));
   updateAccountButton();
   showDashboard();
@@ -903,7 +924,6 @@ function changeAccessStatus(requestId, newStatus) {
       return;
     }
 
-    // Transfer the single librarian role.
     users.forEach(user => {
       user.role = "User";
     });
@@ -912,7 +932,6 @@ function changeAccessStatus(requestId, newStatus) {
     activeLibrarianEmail = newLibrarian.email;
     request.status = "Approved";
 
-    // The previous librarian becomes a regular user.
     currentUser =
       users.find(user => user.email === currentUser.email) || null;
 
@@ -921,7 +940,7 @@ function changeAccessStatus(requestId, newStatus) {
     showDashboard();
 
     alert(
-      "Librarian access approved. The new librarian can sign in to manage the library."
+      "Librarian access approved. The new librarian can sign in."
     );
   }
 }
@@ -972,7 +991,56 @@ function logout() {
   renderBooks();
 }
 
-// EVENT LISTENERS
+// Refresh shared data when another tab changes localStorage.
+window.addEventListener("storage", event => {
+  if (event.key === STORAGE.books) {
+    books = load(STORAGE.books, BOOKS);
+    renderBooks();
+  }
+
+  if (event.key === STORAGE.requests) {
+    requests = load(STORAGE.requests, []);
+    renderBooks();
+
+    if (getElement("dashboardModal") &&
+        !getElement("dashboardModal").classList.contains("hidden")) {
+      showDashboard();
+    }
+  }
+
+  if (event.key === STORAGE.users) {
+    users = load(STORAGE.users, []);
+    currentUser = currentUser
+      ? users.find(user => user.email === currentUser.email) || null
+      : null;
+
+    updateAccountButton();
+  }
+
+  if (event.key === STORAGE.access) {
+    accessRequests = load(STORAGE.access, []);
+    if (isLibrarian()) showDashboard();
+  }
+
+  if (event.key === STORAGE.librarian) {
+    activeLibrarianEmail = load(
+      STORAGE.librarian,
+      INITIAL_LIBRARIAN_EMAIL
+    );
+
+    users = load(STORAGE.users, []);
+    currentUser = currentUser
+      ? users.find(user => user.email === currentUser.email) || null
+      : null;
+
+    updateAccountButton();
+
+    if (getElement("dashboardModal") &&
+        !getElement("dashboardModal").classList.contains("hidden")) {
+      showDashboard();
+    }
+  }
+});
 
 document.addEventListener("DOMContentLoaded", () => {
   initialize();
@@ -984,8 +1052,13 @@ document.addEventListener("DOMContentLoaded", () => {
     authForm.addEventListener("submit", handleAuth);
   }
 
-  ["searchInput", "search", "languageFilter",
-   "categoryFilter", "availabilityFilter"].forEach(id => {
+  [
+    "searchInput",
+    "search",
+    "languageFilter",
+    "categoryFilter",
+    "availabilityFilter"
+  ].forEach(id => {
     const element = document.getElementById(id);
     if (element) {
       element.addEventListener("input", renderBooks);
@@ -1046,3 +1119,4 @@ document.addEventListener("DOMContentLoaded", () => {
     }
   });
 });
+
